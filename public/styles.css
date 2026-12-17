@@ -38,7 +38,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--laranja);outline-o
   border-bottom:1px solid rgba(255,255,255,.12);
 }
 .marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-size:1.15rem;letter-spacing:.02em}
-.marca img{width:44px;height:49px;object-fit:cover;border-radius:50%}
+.marca img{width:52px;height:auto;object-fit:contain;border-radius:0}
 .topo nav{display:none;gap:1.4rem;margin-left:auto}
 .topo nav a{text-decoration:none;color:var(--texto-claro);font-weight:600}
 .topo nav a:hover{color:var(--laranja)}
@@ -122,7 +122,7 @@ details p{color:#33445e;margin:.8rem 0 0}
 
 /* Contacto e rodapé */
 .contacto{text-align:center}
-.logo-grande{width:140px;margin:0 auto 1.4rem;border-radius:50%}
+.logo-grande{width:140px;height:auto;object-fit:contain;margin:0 auto 1.4rem;border-radius:0}
 footer{padding:2.5rem 1.2rem 7rem;border-top:1px solid rgba(255,255,255,.12);text-align:center;color:#b9c6da}
 footer a{color:#fff;font-weight:700}
 .miudo{font-size:.88rem;max-width:760px;margin:1rem auto 0}
