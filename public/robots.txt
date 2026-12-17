@@ -1,0 +1,6 @@
+# TNT Digital
+# SUBSTITUIR: quando houver domínio próprio, trocar o URL do sitemap abaixo.
+User-agent: *
+Allow: /
+
+Sitemap: https://tntdigitalagencia.pages.dev/sitemap.xml
