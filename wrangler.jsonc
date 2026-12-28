@@ -1,18 +1,16 @@
 {
   // Cloudflare Workers Static Assets.
   "name": "site-tntdigital",
-  "main": "src/calendario-leads-worker.js",
   "compatibility_date": "2026-11-08",
   "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
-  },
-  "d1_databases": [
-    {
-      "binding": "LEADS_DB",
-      "database_name": "tnt-calendario-leads",
-      "database_id": "4d05c9eb-7d99-4995-8cde-b4bccedb7c8a"
-    }
-  ]
+    "directory": "./public"
+  }
 }
+
+
+
+
+
+
+
+
